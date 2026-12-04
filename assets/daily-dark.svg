@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="283" viewBox="0 0 1000 283" role="img" aria-label="Conceito de dados do dia 04/12/2026: Import vs DirectQuery. O Import carrega os dados em memória e responde rápido. O DirectQuery consulta a fonte a cada interação e mantém os dados atuais, mas depende do desempenho dela.">
+<!-- made with Profile README Studio by Emilly Budri · github.com/emillybudri/profile-readme-studio -->
+  <title>Conceito de dados do dia 04/12/2026: Import vs DirectQuery. O Import carrega os dados em memória e responde rápido. O DirectQuery consulta a fonte a cada interação e mantém os dados atuais, mas depende do desempenho dela.</title>
+  <defs>
+<linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#060a18"/><stop offset=".55" stop-color="#040712"/><stop offset="1" stop-color="#070c1e"/></linearGradient><clipPath id="paper-clip"><rect width="1000" height="283" rx="20"/></clipPath><linearGradient id="rule" x1="0" x2="1"><stop stop-color="#5b8def"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><clipPath id="box"><rect x="596" y="56" width="360" height="170" rx="20"/></clipPath>
+    <style>
+      .rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
+      .d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.28s}
+      .d4{animation-delay:.38s}.d5{animation-delay:.48s}.d6{animation-delay:.58s}
+      @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      .drift{animation:drift 14s ease-in-out infinite}
+      .drift2{animation:drift2 18s ease-in-out infinite}
+      @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(14px,-12px)}}
+      @keyframes drift2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-16px,10px) scale(1.06)}}
+      .float{animation:float 7s ease-in-out infinite}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+      .twinkle{animation:twinkle 4s ease-in-out infinite}
+      @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+      .live{animation:live 2.4s ease-in-out infinite}
+      @keyframes live{0%,100%{opacity:1}50%{opacity:.25}}
+      .spin{animation:spin 40s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .pop{animation:pop .6s cubic-bezier(.3,1.4,.5,1) both;transform-box:fill-box;transform-origin:center}
+      @keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+      .grow{animation:grow 1.1s cubic-bezier(.16,1,.3,1) .3s both}
+      @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      .draw{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 2.2s ease-out .3s forwards}
+      @keyframes draw{to{stroke-dashoffset:0}}
+
+      @media (prefers-reduced-motion: reduce){
+        *{animation:none !important}
+        .draw{stroke-dashoffset:0}
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#paper-clip)">
+    <rect width="1000" height="283" fill="url(#paper)"/>
+    <path class="drift" d="M111.7 344.9 Q91.5 406.8 24.9 398.4 Q-41.7 390.0 -75.9 336.5 Q-110.0 283.0 -71.7 236.8 Q-33.3 190.7 29.7 173.8 Q92.8 156.9 112.3 220.0 Q131.8 283.0 111.7 344.9Z" fill="#0d1738" opacity="0.8"/>
+    <path d="M18 24V259" stroke="#5b8def" stroke-width="4" stroke-linecap="round"/>
+    <path d="M940 1H999V60Z" fill="#14214a"/>
+    <g font-family="'Segoe UI', 'SF Pro Text', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+      <g class="rise d1">
+        <circle class="live" cx="49" cy="52" r="4.5" fill="#4ade80"/>
+        <text x="62" y="56.5" font-size="11.5" font-weight="600" letter-spacing="3" fill="#5b8def">CONCEITO DE DADOS DO DIA · 04/12/2026</text>
+      </g>
+      <text class="rise d2" x="42" y="112" font-size="30" font-weight="700" letter-spacing="-.4" fill="#f6f8ff" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Import vs DirectQuery</text>
+      <rect class="rise d3 grow" style="transform-origin:44px 0" x="44" y="126" width="80" height="4" rx="2" fill="url(#rule)"/>
+      <g class="rise d3"><text x="44" y="150" font-size="14.5" fill="#cdd7f5">O Import carrega os dados em memória e responde rápido. O</text><text x="44" y="173" font-size="14.5" fill="#cdd7f5">DirectQuery consulta a fonte a cada interação e mantém os dados</text><text x="44" y="196" font-size="14.5" fill="#cdd7f5">atuais, mas depende do desempenho dela.</text><text x="44" y="225" font-size="12" font-style="italic" fill="#aebbe6">— Power BI</text></g>
+      <text class="rise d4" x="44" y="257" font-size="9.5" letter-spacing="1.4" fill="#aebbe6" font-family="'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace">ATUALIZADO AUTOMATICAMENTE TODA MANHÃ · UM NOVO A CADA DIA</text>
+      <g class="rise d4">
+        <rect x="596" y="56" width="360" height="170" rx="20" fill="#060a18" stroke="#14214a" stroke-width="1.5"/>
+        <g clip-path="url(#box)"><g transform="translate(596 56)">
+      <ellipse cx="180" cy="85" rx="150" ry="70" fill="#0d1738" opacity=".7"/>
+      <path class="drift" d="M109.2 159.5 Q92.5 179.0 68.1 182.2 Q43.8 185.5 35.4 162.7 Q27.0 140.0 34.7 116.2 Q42.5 92.4 68.1 95.6 Q93.8 98.9 109.9 119.4 Q126.0 140.0 109.2 159.5Z" fill="#0d1738" opacity="1"/>
+      <g fill="none" stroke="#1e40af">
+        <circle cx="180" cy="85" r="58" stroke-dasharray="3 6"/>
+        <circle cx="180" cy="85" r="40"/>
+      </g>
+      <g class="spin" style="transform-origin:180px 85px;animation-duration:14s">
+        <circle cx="238" cy="85" r="5" fill="#a78bfa"/>
+      </g>
+      <circle cx="180" cy="85" r="30" fill="#060a18" stroke="#5b8def" stroke-width="1.6"/>
+      <g class="float"><g transform="translate(164 69) scale(0.667)" fill="none" stroke="#5b8def" stroke-width="3.60" stroke-linecap="round" stroke-linejoin="round"><path d="M14 38a9 9 0 0 1-1-18 12 12 0 0 1 23-2 9 9 0 0 1 0 20H14Z"/></g></g>
+      <path class="twinkle" style="animation-delay:0.2s" fill="#5b8def" d="M92 33 Q93.96 38.04 99 40 Q93.96 41.96 92 47 Q90.04 41.96 85 40 Q90.04 38.04 92 33Z"/>
+      <path class="twinkle" style="animation-delay:1.1s" fill="#facc15" d="M286 127 Q288.52 133.48 295 136 Q288.52 138.52 286 145 Q283.48 138.52 277 136 Q283.48 133.48 286 127Z"/>
+      <path class="twinkle" style="animation-delay:2s" fill="#a78bfa" d="M300 32 Q301.12 34.88 304 36 Q301.12 37.12 300 40 Q298.88 37.12 296 36 Q298.88 34.88 300 32Z"/>
+      <g transform="translate(276 16)">
+        <rect width="70" height="24" rx="12" fill="#060a18" stroke="#14214a"/>
+        <text x="35" y="16" text-anchor="middle" font-size="11" fill="#aebbe6" font-family="'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace">20 / 35</text>
+      </g></g></g>
+      </g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="281" rx="19" fill="none" stroke="#5b8def" stroke-opacity=".18" stroke-width="2"/>
+</svg>

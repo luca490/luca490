@@ -1,0 +1,43 @@
+name: Profile refresh
+
+on:
+  schedule:
+    - cron: "17 6 * * *"     # every day at 06:17 UTC; pick a minute off the hour to avoid queue spikes
+  workflow_dispatch:          # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths: ["brand.json", "data/daily.json", "assets/src/**", "scripts/**", ".github/workflows/profile.yml"]
+
+permissions:
+  contents: write             # lets the bot commit the refreshed SVGs
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Build every card in light and dark
+        env:
+          # PROFILE_TOKEN: personal token saved in Settings → Secrets and variables → Actions.
+          # Optional. Without it the panel shows public data only and no profile views.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python scripts/build.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ data/
+          git diff --staged --quiet || git commit -m "chore: daily profile refresh"
+          git push

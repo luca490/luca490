@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="332" viewBox="0 0 1000 332" role="img" aria-label="O que eu faço: Dados brutos viram decisões claras. Analista de dados com foco em Power BI. Construo dashboards, pipelines de ETL e relatórios automatizados com Python, SQL e DAX para transformar dados em insights de negócio.">
+<!-- made with Profile README Studio by Emilly Budri · github.com/emillybudri/profile-readme-studio -->
+  <title>O que eu faço: Dados brutos viram decisões claras. Analista de dados com foco em Power BI. Construo dashboards, pipelines de ETL e relatórios automatizados com Python, SQL e DAX para transformar dados em insights de negócio.</title>
+  <defs>
+<linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#060a18"/><stop offset=".55" stop-color="#040712"/><stop offset="1" stop-color="#070c1e"/></linearGradient><clipPath id="paper-clip"><rect width="1000" height="332" rx="20"/></clipPath><linearGradient id="cardArt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a9bff5"/><stop offset=".6" stop-color="#5b8def"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <style>
+      .rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
+      .d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.28s}
+      .d4{animation-delay:.38s}.d5{animation-delay:.48s}.d6{animation-delay:.58s}
+      @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+      .drift{animation:drift 14s ease-in-out infinite}
+      .drift2{animation:drift2 18s ease-in-out infinite}
+      @keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(14px,-12px)}}
+      @keyframes drift2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-16px,10px) scale(1.06)}}
+      .float{animation:float 7s ease-in-out infinite}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+      .twinkle{animation:twinkle 4s ease-in-out infinite}
+      @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+      .live{animation:live 2.4s ease-in-out infinite}
+      @keyframes live{0%,100%{opacity:1}50%{opacity:.25}}
+      .spin{animation:spin 40s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      .pop{animation:pop .6s cubic-bezier(.3,1.4,.5,1) both;transform-box:fill-box;transform-origin:center}
+      @keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+      .grow{animation:grow 1.1s cubic-bezier(.16,1,.3,1) .3s both}
+      @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      .draw{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 2.2s ease-out .3s forwards}
+      @keyframes draw{to{stroke-dashoffset:0}}
+
+      .cursor{animation:cursor 6s cubic-bezier(.6,0,.3,1) infinite}
+      @keyframes cursor{0%{transform:translate(-160px,-120px);opacity:0}15%{opacity:1}45%,70%{transform:translate(0,0);opacity:1}100%{transform:translate(0,0);opacity:0}}
+      .ripple{opacity:0;transform-origin:center;transform-box:fill-box;animation:ripple 6s ease-out infinite}
+      @keyframes ripple{0%,44%{opacity:0;transform:scale(.6)}48%{opacity:.9}70%,100%{opacity:0;transform:scale(1.8)}}
+
+      @media (prefers-reduced-motion: reduce){
+        *{animation:none !important}
+        .draw{stroke-dashoffset:0}
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#paper-clip)">
+    <rect width="1000" height="332" fill="url(#paper)"/>
+    <path class="drift" d="M91.0 95.9 Q44.5 151.7 -29.0 167.3 Q-102.5 182.9 -132.5 111.4 Q-162.5 40.0 -128.8 -25.0 Q-95.0 -89.9 -26.8 -78.2 Q41.5 -66.5 89.5 -13.3 Q137.5 40.0 91.0 95.9Z" fill="#0d1738" opacity="0.7"/>
+    <path d="M40 34V298" stroke="#5b8def" stroke-width="3" stroke-linecap="round"/>
+    <circle class="drift2" cx="520" cy="44" r="16" fill="none" stroke="#1e40af" stroke-dasharray="3 4"/>
+    <g font-family="'Segoe UI', 'SF Pro Text', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+      <text class="rise d1" x="64" y="62" font-size="12" font-weight="600" letter-spacing="3" fill="#5b8def">O QUE EU FAÇO</text>
+      <g class="rise d2"><text x="64" y="112" font-size="30" font-weight="700" letter-spacing="-.6" fill="#f6f8ff" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Dados brutos viram</text><text x="64" y="150" font-size="30" font-weight="700" letter-spacing="-.6" fill="#f6f8ff" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif"><tspan fill="#5b8def">decisões claras</tspan>.</text></g>
+      <g class="rise d3"><text x="64" y="202" font-size="15" fill="#cdd7f5">Analista de dados com foco em Power BI. Construo</text><text x="64" y="226" font-size="15" fill="#cdd7f5">dashboards, pipelines de ETL e relatórios automatizados com</text><text x="64" y="250" font-size="15" fill="#cdd7f5">Python, SQL e DAX para transformar dados em insights de</text><text x="64" y="274" font-size="15" fill="#cdd7f5">negócio.</text></g>
+      <g class="rise d4">
+    <g class="float" style="animation-duration:9s">
+      <rect x="586" y="48.0" width="380" height="236" rx="16" fill="#060a18" stroke="#14214a" stroke-width="1.4"/><rect x="586" y="48.0" width="380" height="236" rx="16" fill="#060a18" stroke="#14214a" stroke-width="1.4"/><path d="M586 82.0H966" stroke="#14214a" stroke-width="1.2"/><g><circle cx="606" cy="65.0" r="4.5" fill="#5b8def"/><circle cx="621" cy="65.0" r="4.5" fill="#5b8def" opacity=".55"/><circle cx="636" cy="65.0" r="4.5" fill="#5b8def" opacity=".28"/></g>
+      <rect x="604" y="98.0" width="70" height="170" rx="10" fill="#0b1228"/>
+      <rect x="616" y="114.0" width="46" height="8" rx="4" fill="#14214a"/><rect x="616" y="138.0" width="40" height="8" rx="4" fill="#14214a"/><rect x="616" y="162.0" width="34" height="8" rx="4" fill="#14214a"/><rect x="616" y="186.0" width="28" height="8" rx="4" fill="#14214a"/><rect x="616" y="210.0" width="22" height="8" rx="4" fill="#14214a"/>
+      <rect x="690" y="98.0" width="258" height="96" rx="12" fill="url(#cardArt)"/>
+      <path class="drift" d="M932.7 181.3 Q921.3 194.5 904.7 196.7 Q888.1 198.9 882.5 183.5 Q876.8 168.0 882.0 151.8 Q887.3 135.6 904.7 137.8 Q922.1 140.0 933.1 154.0 Q944.1 168.0 932.7 181.3Z" fill="#6e9bf3" opacity="0.55"/>
+      <path class="twinkle" style="animation-delay:0.4s" fill="#f4f7ff" d="M726 119.0 Q728.52 125.48 735 128.0 Q728.52 130.52 726 137.0 Q723.48 130.52 717 128.0 Q723.48 125.48 726 119.0Z"/>
+      <rect x="690" y="208.0" width="170" height="10" rx="5" fill="#f6f8ff" opacity=".75"/>
+      <rect x="690" y="228.0" width="220" height="8" rx="4" fill="#14214a"/>
+      <rect x="690" y="244.0" width="150" height="8" rx="4" fill="#14214a"/>
+      <rect x="872" y="238.0" width="76" height="28" rx="14" fill="#5b8def"/>
+      <text x="910" y="256.0" text-anchor="middle" font-size="11" font-weight="700" fill="#060a18">GO</text>
+      <circle class="ripple" cx="910" cy="252.0" r="14" fill="none" stroke="#5b8def" stroke-width="2"/>
+      <g class="cursor"><path transform="translate(922 254.0) scale(.5)" d="M10 6v30l8-7 6 13 6-3-6-12h11L10 6Z" fill="#f6f8ff" stroke="#060a18" stroke-width="2.5"/></g>
+    </g></g>
+      <g class="float" style="animation-delay:-0s"><g class="pop" style="animation-delay:0.6s"><g transform="translate(560 52)"><rect x="0" y="0" width="87" height="30" rx="15.0" fill="#060a18" stroke="#14214a" stroke-width="1.2"/><circle cx="18" cy="15.0" r="4" fill="#5b8def"/><text x="28" y="19.3" font-size="12" fill="#f6f8ff">Análise</text></g></g></g><g class="float" style="animation-delay:-2s"><g class="pop" style="animation-delay:0.75s"><g transform="translate(880 96)"><rect x="0" y="0" width="106" height="30" rx="15.0" fill="#060a18" stroke="#14214a" stroke-width="1.2"/><circle cx="18" cy="15.0" r="4" fill="#a78bfa"/><text x="28" y="19.3" font-size="12" fill="#f6f8ff">Engenharia</text></g></g></g><g class="float" style="animation-delay:-4s"><g class="pop" style="animation-delay:0.8999999999999999s"><g transform="translate(600 280)"><rect x="0" y="0" width="55" height="30" rx="15.0" fill="#060a18" stroke="#14214a" stroke-width="1.2"/><circle cx="18" cy="15.0" r="4" fill="#facc15"/><text x="28" y="19.3" font-size="12" fill="#f6f8ff">BI</text></g></g></g>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="330" rx="19" fill="none" stroke="#5b8def" stroke-opacity=".18" stroke-width="2"/>
+</svg>

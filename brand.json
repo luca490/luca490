@@ -1,0 +1,151 @@
+{
+  "identity": {
+    "name": "Lucas de Lima Oliveira",
+    "monogram": "LO",
+    "github": "luca490",
+    "role": "Analista de Dados · Power BI",
+    "tagline": "Transformo dados brutos em insights estratégicos para decisões de negócio.",
+    "location": "Brasil",
+    "website": "lks-data.vercel.app",
+    "website_url": "https://lks-data.vercel.app",
+    "linkedin": "in/lucaslima020106",
+    "linkedin_url": "https://www.linkedin.com/in/lucaslima020106/",
+    "email": "lucastech216@gmail.com"
+  },
+  "tone": "technical, precise and direct",
+  "language": "pt",
+  "fonts": {},
+  "hero": {
+    "ticker": ["Power BI", "Python", "SQL", "DAX", "ETL", "Airflow", "AWS", "Azure"]
+  },
+  "about": {
+    "kicker": "O que eu faço",
+    "headline": "Dados brutos viram decisões claras.",
+    "highlight": "decisões claras",
+    "body": "Analista de dados com foco em Power BI. Construo dashboards, pipelines de ETL e relatórios automatizados com Python, SQL e DAX para transformar dados em insights de negócio.",
+    "chips": ["Análise", "Engenharia", "BI"]
+  },
+  "stack": [
+    {
+      "group": "BI e Análise",
+      "icon": "layers",
+      "items": ["Power BI", "DAX", "Power Query", "Google Analytics"]
+    },
+    {
+      "group": "Linguagens e Dados",
+      "icon": "code",
+      "items": ["Python", "SQL", "Java", "Spring Boot", "MongoDB"]
+    },
+    {
+      "group": "Engenharia e Nuvem",
+      "icon": "cloud",
+      "items": ["Airflow", "ETL", "Data Lakes", "AWS", "Azure"]
+    }
+  ],
+  "pillars": [
+    {
+      "title": "Dados confiáveis",
+      "icon": "compass",
+      "text": "Antes de qualquer gráfico, o dado precisa estar limpo, modelado e fácil de auditar."
+    },
+    {
+      "title": "Automação",
+      "icon": "bolt",
+      "text": "Relatórios e pipelines que rodam sozinhos, para o time gastar tempo analisando e não copiando planilhas."
+    },
+    {
+      "title": "Foco no negócio",
+      "icon": "layers",
+      "text": "Cada dashboard responde a uma pergunta de decisão, sem enfeite que não ajuda ninguém."
+    }
+  ],
+  "daily": {
+    "file": "data/daily.json",
+    "utc_offset_hours": -3,
+    "date_format": "%d/%m/%Y"
+  },
+  "telemetry": {
+    "stats": ["views", "commits", "followers"],
+    "utc_offset_hours": -3,
+    "ignore_languages": ["HTML", "Jupyter Notebook"],
+    "labels": {}
+  },
+  "footer": {
+    "kicker": "Vamos conversar",
+    "headline": "Vamos transformar seus dados em decisões.",
+    "sub": "Aberto a oportunidades em dados e a projetos de consultoria em Power BI.",
+    "links": ["lks-data.vercel.app", "in/lucaslima020106", "lucastech216@gmail.com"]
+  },
+  "sections": [
+    { "id": "hero", "link": "https://lks-data.vercel.app" },
+    "divider",
+    "about",
+    "divider",
+    { "id": "stack", "heading": "Minha stack" },
+    "divider",
+    { "id": "pillars", "heading": "Como eu trabalho" },
+    "divider",
+    { "id": "daily", "heading": "Conceito de dados do dia" },
+    "divider",
+    { "id": "telemetry", "heading": "Atividade" },
+    { "id": "footer", "link": "https://lks-data.vercel.app" }
+  ],
+  "palette": {
+    "light": {
+      "bg": "#f8faff",
+      "bg2": "#eaf0fd",
+      "surface": "#fdfeff",
+      "inset": "#f2f6fe",
+      "line": "#d3dffa",
+      "ink": "#070d1f",
+      "ink2": "#4b5468",
+      "ink3": "#5f6880",
+      "accent": "#1d4ed8",
+      "accent_strong": "#1e3a8a",
+      "accent_soft": "#93b4f8",
+      "accent_wash": "#dce7fc",
+      "secondary": "#6d28d9",
+      "tertiary": "#8a5a00",
+      "live": "#16a34a",
+      "heat0": "#e8effd",
+      "heat1": "#bfd3f9",
+      "heat2": "#8fb0f4",
+      "heat3": "#4f81ec",
+      "heat4": "#1d4ed8",
+      "night": "#070d1f",
+      "night2": "#172554",
+      "on_night": "#f4f7ff",
+      "on_night2": "#a9bff5",
+      "glow": "#6e9bf3",
+      "deep": "#1e40af"
+    },
+    "dark": {
+      "bg": "#040712",
+      "bg2": "#070c1e",
+      "surface": "#060a18",
+      "inset": "#0b1228",
+      "line": "#14214a",
+      "ink": "#f6f8ff",
+      "ink2": "#cdd7f5",
+      "ink3": "#aebbe6",
+      "accent": "#5b8def",
+      "accent_strong": "#a9bff5",
+      "accent_soft": "#1e40af",
+      "accent_wash": "#0d1738",
+      "secondary": "#a78bfa",
+      "tertiary": "#facc15",
+      "live": "#4ade80",
+      "heat0": "#0b1228",
+      "heat1": "#1b2c63",
+      "heat2": "#2d4ca3",
+      "heat3": "#3f6ad8",
+      "heat4": "#5b8def",
+      "night": "#070d1f",
+      "night2": "#172554",
+      "on_night": "#f4f7ff",
+      "on_night2": "#a9bff5",
+      "glow": "#6e9bf3",
+      "deep": "#1e40af"
+    }
+  }
+}
