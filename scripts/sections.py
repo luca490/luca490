@@ -19,6 +19,21 @@ def _id(brand):
     return brand["identity"]
 
 
+# ── logo LKS (vetor; cor segue a paleta) ─────────────────────────────────
+
+LOGO_PATHS = ("M0 0H90V360H210V450H0Z M120 0H210V330H120Z "
+              "M240 0H330V95A45 45 0 0 1 285 140H240Z "
+              "M240 160H285A45 45 0 0 1 330 205V450H240Z "
+              "M360 360H540V450H360Z "
+              "M540 0L409 42L433 65L361 150L445 240L361 330H451L540 240L451 147L483 110L511 134Z")
+
+
+def _logo(x, y, h=34, color="accent"):
+    s = h / 450
+    return (f'<g aria-hidden="true" transform="translate({x} {y}) scale({s:.4f})" fill="{{{{c:{color}}}}}">'
+            f'<path d="{LOGO_PATHS}"/></g>')
+
+
 # ── hero ─────────────────────────────────────────────────────────────────
 
 def hero_stage(brand):
@@ -247,8 +262,16 @@ def stack(brand):
     groups = brand.get("stack", [])
     me = _id(brand)
     label = "Tools: " + ", ".join(i for g in groups for i in g["items"])
-    X0, X1, ROW, CHIP_H = 214, 966, 42, 30
     colors = ("accent", "secondary", "tertiary")
+    # o rótulo mais longo decide onde fica a divisória e onde começam os chips
+    LABEL_MAX = 190
+    label_size = 11
+    def _label_w(size):
+        return max((text_width(g["group"].upper(), size, "caps", 2.2) for g in groups), default=0) * 1.06
+    while label_size > 9.5 and _label_w(label_size) > LABEL_MAX:
+        label_size -= 0.5
+    DIV_X = max(190, 68 + _label_w(label_size) + 22)
+    X0, X1, ROW, CHIP_H = DIV_X + 24, 966, 42, 30
 
     rows_svg, y, n = [], 70, 0
     for gi, g in enumerate(groups):
@@ -265,7 +288,7 @@ def stack(brand):
         rows_svg.append(
             f'<g class="rise" style="animation-delay:{gi * .08:.2f}s">'
             f'{icon(g.get("icon", "spark"), 36, y + block_h / 2 - 11, 22, colors[gi % 3], 2.2)}'
-            f'<text x="68" y="{y + block_h / 2 + 4:.0f}" font-size="11" font-weight="700" letter-spacing="2.2" fill="{{{{c:{colors[gi % 3]}}}}}">{esc(g["group"].upper())}</text>'
+            f'<text x="68" y="{y + block_h / 2 + 4:.0f}" font-size="{label_size:g}" font-weight="700" letter-spacing="2.2" fill="{{{{c:{colors[gi % 3]}}}}}">{esc(g["group"].upper())}</text>'
             f'</g>' + "".join(chips))
         y = line_y + CHIP_H + 26
         if gi < len(groups) - 1:
@@ -274,7 +297,7 @@ def stack(brand):
 
     return f"""{svg_open(1000, H, label, "", "")}
   {window_chrome(1, 1, 998, H - 2, f"{me.get('github', 'me')} / toolkit", 18, "surface")}
-  <path d="M190 50V{H - 18}" stroke="{{{{c:line}}}}"/>
+  <path d="M{DIV_X:.0f} 50V{H - 18}" stroke="{{{{c:line}}}}"/>
   <g {F_BODY}>{"".join(rows_svg)}</g>
 </svg>"""
 
@@ -629,9 +652,23 @@ def hero_cards(brand):
 </svg>"""
 
 
+LOGO_POS = {  # (x, y, altura) do logo em cada estilo de hero
+    "stage": (40, 24, 34),
+    "terminal": (40, 34, 38),
+    "poster": (918, 18, 38),
+    "editorial": None,  # sem espaço livre nesse layout
+}
+
+
 def hero(brand):
-    return {"editorial": hero_editorial, "terminal": hero_terminal, "poster": hero_poster,
-            "stage": hero_stage}.get(STYLE.get("hero"), hero_cards)(brand)
+    style = STYLE.get("hero")
+    svg = {"editorial": hero_editorial, "terminal": hero_terminal, "poster": hero_poster,
+           "stage": hero_stage}.get(style, hero_cards)(brand)
+    pos = LOGO_POS.get(style, (40, 24, 34))  # padrão: o hero "soft"
+    if not pos:
+        return svg
+    i = svg.rfind("</svg>")
+    return svg[:i] + _logo(*pos) + "\n" + svg[i:]
 
 
 def footer(brand):

@@ -28,18 +28,33 @@
   "stack": [
     {
       "group": "BI e Análise",
-      "icon": "layers",
-      "items": ["Power BI", "DAX", "Power Query", "Google Analytics"]
+      "icon": "palette",
+      "items": ["Power BI", "DAX", "Power Query"]
     },
     {
-      "group": "Linguagens e Dados",
+      "group": "Linguagens",
       "icon": "code",
-      "items": ["Python", "SQL", "Java", "Spring Boot", "MongoDB"]
+      "items": ["Python", "Java", "Spring Boot"]
     },
     {
-      "group": "Engenharia e Nuvem",
+      "group": "Engenharia de Dados",
+      "icon": "bolt",
+      "items": ["Airflow", "ETL", "Data Lakes"]
+    },
+    {
+      "group": "Bancos de Dados",
+      "icon": "layers",
+      "items": ["SQL", "MongoDB"]
+    },
+    {
+      "group": "Nuvem",
       "icon": "cloud",
-      "items": ["Airflow", "ETL", "Data Lakes", "AWS", "Azure"]
+      "items": ["AWS", "Azure"]
+    },
+    {
+      "group": "Web Analytics",
+      "icon": "globe",
+      "items": ["Google Analytics"]
     }
   ],
   "pillars": [
@@ -49,14 +64,14 @@
       "text": "Antes de qualquer gráfico, o dado precisa estar limpo, modelado e fácil de auditar."
     },
     {
-      "title": "Automação",
-      "icon": "bolt",
-      "text": "Relatórios e pipelines que rodam sozinhos, para o time gastar tempo analisando e não copiando planilhas."
-    },
-    {
       "title": "Foco no negócio",
       "icon": "layers",
       "text": "Cada dashboard responde a uma pergunta de decisão, sem enfeite que não ajuda ninguém."
+    },
+    {
+      "title": "Automação",
+      "icon": "bolt",
+      "text": "Relatórios e pipelines que rodam sozinhos, para o time gastar tempo analisando e não copiando planilhas."
     }
   ],
   "daily": {
@@ -92,60 +107,60 @@
   ],
   "palette": {
     "light": {
-      "bg": "#f8faff",
-      "bg2": "#eaf0fd",
+      "bg": "#f6f9ff",
+      "bg2": "#e8f0fd",
       "surface": "#fdfeff",
-      "inset": "#f2f6fe",
-      "line": "#d3dffa",
-      "ink": "#070d1f",
-      "ink2": "#4b5468",
-      "ink3": "#5f6880",
-      "accent": "#1d4ed8",
+      "inset": "#f0f5fe",
+      "line": "#d2e0f7",
+      "ink": "#030b1b",
+      "ink2": "#3f4f6b",
+      "ink3": "#55678a",
+      "accent": "#2563eb",
       "accent_strong": "#1e3a8a",
-      "accent_soft": "#93b4f8",
-      "accent_wash": "#dce7fc",
+      "accent_soft": "#93b8f8",
+      "accent_wash": "#dbe8fd",
       "secondary": "#6d28d9",
-      "tertiary": "#8a5a00",
+      "tertiary": "#946200",
       "live": "#16a34a",
-      "heat0": "#e8effd",
-      "heat1": "#bfd3f9",
-      "heat2": "#8fb0f4",
-      "heat3": "#4f81ec",
-      "heat4": "#1d4ed8",
-      "night": "#070d1f",
-      "night2": "#172554",
-      "on_night": "#f4f7ff",
-      "on_night2": "#a9bff5",
-      "glow": "#6e9bf3",
-      "deep": "#1e40af"
+      "heat0": "#e6eefc",
+      "heat1": "#bcd3fa",
+      "heat2": "#8db4f6",
+      "heat3": "#4f86ee",
+      "heat4": "#2563eb",
+      "night": "#030b1b",
+      "night2": "#0b1e45",
+      "on_night": "#f8fafc",
+      "on_night2": "#a9bfe3",
+      "glow": "#60a5fa",
+      "deep": "#1e3a8a"
     },
     "dark": {
-      "bg": "#040712",
-      "bg2": "#070c1e",
-      "surface": "#060a18",
-      "inset": "#0b1228",
-      "line": "#14214a",
-      "ink": "#f6f8ff",
-      "ink2": "#cdd7f5",
-      "ink3": "#aebbe6",
-      "accent": "#5b8def",
-      "accent_strong": "#a9bff5",
-      "accent_soft": "#1e40af",
-      "accent_wash": "#0d1738",
+      "bg": "#030b1b",
+      "bg2": "#051024",
+      "surface": "#07152e",
+      "inset": "#0a1a38",
+      "line": "#14284f",
+      "ink": "#f8fafc",
+      "ink2": "#cbd5e5",
+      "ink3": "#93a8c7",
+      "accent": "#3b82f6",
+      "accent_strong": "#93c5fd",
+      "accent_soft": "#1e3a8a",
+      "accent_wash": "#0a1b3f",
       "secondary": "#a78bfa",
-      "tertiary": "#facc15",
+      "tertiary": "#f5a623",
       "live": "#4ade80",
-      "heat0": "#0b1228",
-      "heat1": "#1b2c63",
-      "heat2": "#2d4ca3",
-      "heat3": "#3f6ad8",
-      "heat4": "#5b8def",
-      "night": "#070d1f",
-      "night2": "#172554",
-      "on_night": "#f4f7ff",
-      "on_night2": "#a9bff5",
-      "glow": "#6e9bf3",
-      "deep": "#1e40af"
+      "heat0": "#0a1a38",
+      "heat1": "#12306b",
+      "heat2": "#1e4fa8",
+      "heat3": "#2f6fdb",
+      "heat4": "#3b82f6",
+      "night": "#030b1b",
+      "night2": "#0b1e45",
+      "on_night": "#f8fafc",
+      "on_night2": "#a9bfe3",
+      "glow": "#60a5fa",
+      "deep": "#1e3a8a"
     }
   }
 }

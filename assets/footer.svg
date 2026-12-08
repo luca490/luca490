@@ -2,7 +2,7 @@
 <!-- made with Profile README Studio by Emilly Budri · github.com/emillybudri/profile-readme-studio -->
   <title>Vamos conversar. Vamos transformar seus dados em decisões. Aberto a oportunidades em dados e a projetos de consultoria em Power BI. lks-data.vercel.app · in/lucaslima020106 · lucastech216@gmail.com</title>
   <defs>
-<linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#fdfeff"/><stop offset=".55" stop-color="#f8faff"/><stop offset="1" stop-color="#eaf0fd"/></linearGradient><clipPath id="paper-clip"><rect width="1000" height="260" rx="20"/></clipPath>
+<linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#fdfeff"/><stop offset=".55" stop-color="#f6f9ff"/><stop offset="1" stop-color="#e8f0fd"/></linearGradient><clipPath id="paper-clip"><rect width="1000" height="260" rx="20"/></clipPath>
     <style>
       .rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
       .d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.28s}
@@ -36,15 +36,15 @@
 
   <g clip-path="url(#paper-clip)">
     <rect width="1000" height="260" fill="url(#paper)"/>
-    <path class="drift" d="M630.6 285.1 Q600.5 320.1 556.6 326.0 Q512.8 331.8 497.7 290.9 Q482.6 250.0 496.5 207.1 Q510.5 164.3 556.6 170.1 Q602.8 176.0 631.8 213.0 Q660.8 250.0 630.6 285.1Z" fill="#dce7fc" opacity="0.8"/>
-    <path class="twinkle" style="animation-delay:0.4s" fill="#1d4ed8" d="M600 43 Q601.96 48.04 607 50 Q601.96 51.96 600 57 Q598.04 51.96 593 50 Q598.04 48.04 600 43Z"/>
+    <path class="drift" d="M630.6 285.1 Q600.5 320.1 556.6 326.0 Q512.8 331.8 497.7 290.9 Q482.6 250.0 496.5 207.1 Q510.5 164.3 556.6 170.1 Q602.8 176.0 631.8 213.0 Q660.8 250.0 630.6 285.1Z" fill="#dbe8fd" opacity="0.8"/>
+    <path class="twinkle" style="animation-delay:0.4s" fill="#2563eb" d="M600 43 Q601.96 48.04 607 50 Q601.96 51.96 600 57 Q598.04 51.96 593 50 Q598.04 48.04 600 43Z"/>
     <g font-family="'Segoe UI', 'SF Pro Text', -apple-system, 'Helvetica Neue', Arial, sans-serif">
-      <text class="rise d1" x="40" y="58" font-size="11.5" font-weight="700" letter-spacing="3" fill="#1d4ed8">VAMOS CONVERSAR</text>
-      <g class="rise d2"><text x="40" y="108" font-size="34" font-weight="700" letter-spacing="-.8" fill="#070d1f" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Vamos transformar seus</text><text x="40" y="150" font-size="34" font-weight="700" letter-spacing="-.8" fill="#070d1f" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">dados em decisões.</text></g>
-      <text class="rise d3" x="40" y="196" font-size="15" fill="#4b5468">Aberto a oportunidades em dados e a projetos de consultoria em Power BI.</text>
-      <path d="M620 40V220" stroke="#d3dffa"/>
-      <g class="rise d2"><path d="M660 108H960" stroke="#d3dffa"/><text x="660" y="92" font-size="14" fill="#070d1f">lks-data.vercel.app</text><path d="M944 87h14m-6-6 6 6-6 6" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g class="rise d3"><path d="M660 152H960" stroke="#d3dffa"/><text x="660" y="136" font-size="14" fill="#070d1f">in/lucaslima020106</text><path d="M944 131h14m-6-6 6 6-6 6" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g class="rise d4"><path d="M660 196H960" stroke="#d3dffa"/><text x="660" y="180" font-size="14" fill="#070d1f">lucastech216@gmail.com</text><path d="M944 175h14m-6-6 6 6-6 6" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text class="rise d1" x="40" y="58" font-size="11.5" font-weight="700" letter-spacing="3" fill="#2563eb">VAMOS CONVERSAR</text>
+      <g class="rise d2"><text x="40" y="108" font-size="34" font-weight="700" letter-spacing="-.8" fill="#030b1b" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Vamos transformar seus</text><text x="40" y="150" font-size="34" font-weight="700" letter-spacing="-.8" fill="#030b1b" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">dados em decisões.</text></g>
+      <text class="rise d3" x="40" y="196" font-size="15" fill="#3f4f6b">Aberto a oportunidades em dados e a projetos de consultoria em Power BI.</text>
+      <path d="M620 40V220" stroke="#d2e0f7"/>
+      <g class="rise d2"><path d="M660 108H960" stroke="#d2e0f7"/><text x="660" y="92" font-size="14" fill="#030b1b">lks-data.vercel.app</text><path d="M944 87h14m-6-6 6 6-6 6" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g class="rise d3"><path d="M660 152H960" stroke="#d2e0f7"/><text x="660" y="136" font-size="14" fill="#030b1b">in/lucaslima020106</text><path d="M944 131h14m-6-6 6 6-6 6" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g class="rise d4"><path d="M660 196H960" stroke="#d2e0f7"/><text x="660" y="180" font-size="14" fill="#030b1b">lucastech216@gmail.com</text><path d="M944 175h14m-6-6 6 6-6 6" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
     </g>
   </g>
-  <rect x="1" y="1" width="998" height="258" rx="19" fill="none" stroke="#1d4ed8" stroke-opacity=".18" stroke-width="2"/>
+  <rect x="1" y="1" width="998" height="258" rx="19" fill="none" stroke="#2563eb" stroke-opacity=".18" stroke-width="2"/>
 </svg>

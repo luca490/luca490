@@ -20,7 +20,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
-  <img src="./assets/stack.svg" alt="Tools: Power BI, DAX, Power Query, Google Analytics, Python, SQL, Java, Spring Boot, MongoDB, Airflow, ETL, Data Lakes, AWS, Azure" width="100%" />
+  <img src="./assets/stack.svg" alt="Tools: Power BI, DAX, Power Query, Python, Java, Spring Boot, Airflow, ETL, Data Lakes, SQL, MongoDB, AWS, Azure, Google Analytics" width="100%" />
 </picture>
 
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider.svg" alt="" width="100%" /></picture></div>
@@ -29,7 +29,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pillars-dark.svg" />
-  <img src="./assets/pillars.svg" alt="Principles: Dados confiáveis — Antes de qualquer gráfico, o dado precisa estar limpo, modelado e fácil de auditar.; Automação — Relatórios e pipelines que rodam sozinhos, para o time gastar tempo analisando e não copiando planilhas.; Foco no negócio — Cada dashboard responde a uma pergunta de…" width="100%" />
+  <img src="./assets/pillars.svg" alt="Principles: Dados confiáveis — Antes de qualquer gráfico, o dado precisa estar limpo, modelado e fácil de auditar.; Foco no negócio — Cada dashboard responde a uma pergunta de decisão, sem enfeite que não ajuda ninguém.; Automação — Relatórios e pipelines que rodam sozinhos, para o time gastar…" width="100%" />
 </picture>
 
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider.svg" alt="" width="100%" /></picture></div>
@@ -38,7 +38,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/daily-dark.svg" />
-  <img src="./assets/daily.svg" alt="Conceito de dados do dia 04/12/2026: Import vs DirectQuery. O Import carrega os dados em memória e responde rápido. O DirectQuery consulta a fonte a cada interação e mantém os dados atuais, mas depende do desempenho dela." width="100%" />
+  <img src="./assets/daily.svg" alt="Conceito de dados do dia 08/12/2026: Segurança em nível de linha. A RLS filtra as linhas que cada usuário enxerga com base em regras do modelo. Assim, um mesmo relatório serve a várias áreas sem expor dados indevidos." width="100%" />
 </picture>
 
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider.svg" alt="" width="100%" /></picture></div>
@@ -47,7 +47,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
-  <img src="./assets/telemetry.svg" alt="GitHub activity of luca490: Stars Earned 0, Contributions 11, Followers 4. streak 0d · best 2d." width="100%" />
+  <img src="./assets/telemetry.svg" alt="GitHub activity of luca490: Stars Earned 0, Contributions 0, Followers –. streak 0d · best 0d." width="100%" />
 </picture>
 
 <a href="https://lks-data.vercel.app">

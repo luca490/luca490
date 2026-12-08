@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="288" viewBox="0 0 1000 288" role="img" aria-label="Principles: Dados confiáveis — Antes de qualquer gráfico, o dado precisa estar limpo, modelado e fácil de auditar.; Automação — Relatórios e pipelines que rodam sozinhos, para o time gastar tempo analisando e não copiando planilhas.; Foco no negócio — Cada dashboard responde a uma pergunta de decisão, sem enfeite que não ajuda ninguém.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="288" viewBox="0 0 1000 288" role="img" aria-label="Principles: Dados confiáveis — Antes de qualquer gráfico, o dado precisa estar limpo, modelado e fácil de auditar.; Foco no negócio — Cada dashboard responde a uma pergunta de decisão, sem enfeite que não ajuda ninguém.; Automação — Relatórios e pipelines que rodam sozinhos, para o time gastar tempo analisando e não copiando planilhas.">
 <!-- made with Profile README Studio by Emilly Budri · github.com/emillybudri/profile-readme-studio -->
-  <title>Principles: Dados confiáveis — Antes de qualquer gráfico, o dado precisa estar limpo, modelado e fácil de auditar.; Automação — Relatórios e pipelines que rodam sozinhos, para o time gastar tempo analisando e não copiando planilhas.; Foco no negócio — Cada dashboard responde a uma pergunta de decisão, sem enfeite que não ajuda ninguém.</title>
+  <title>Principles: Dados confiáveis — Antes de qualquer gráfico, o dado precisa estar limpo, modelado e fácil de auditar.; Foco no negócio — Cada dashboard responde a uma pergunta de decisão, sem enfeite que não ajuda ninguém.; Automação — Relatórios e pipelines que rodam sozinhos, para o time gastar tempo analisando e não copiando planilhas.</title>
   <defs>
 
     <style>
@@ -34,30 +34,30 @@
     </style>
   </defs>
 
-  <path d="M340 40V248" stroke="#d3dffa"/><path d="M660 40V248" stroke="#d3dffa"/>
+  <path d="M340 40V248" stroke="#d2e0f7"/><path d="M660 40V248" stroke="#d2e0f7"/>
   <g font-family="'Segoe UI', 'SF Pro Text', -apple-system, 'Helvetica Neue', Arial, sans-serif">
     <g class="rise d1">
-      <circle class="float" style="animation-delay:-0s" cx="66" cy="56" r="30" fill="#dce7fc"/>
-      <g transform="translate(46 36) scale(0.833)" fill="none" stroke="#1d4ed8" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><path d="m31 17-4 10-10 4 4-10 10-4Z"/></g>
-      <text x="280" y="58" text-anchor="end" font-size="13" letter-spacing="2" fill="#5f6880" font-family="'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace">01</text>
-      <rect class="grow" style="transform-origin:40px 0;animation-delay:0.4s" x="40" y="104" width="44" height="4" rx="2" fill="#1d4ed8"/>
-      <text x="40" y="140" font-size="21" font-weight="700" letter-spacing="-.3" fill="#070d1f" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Dados confiáveis</text>
-      <text x="40" y="170" font-size="14" fill="#4b5468">Antes de qualquer gráfico, o dado</text><text x="40" y="192" font-size="14" fill="#4b5468">precisa estar limpo, modelado e</text><text x="40" y="214" font-size="14" fill="#4b5468">fácil de auditar.</text>
+      <circle class="float" style="animation-delay:-0s" cx="66" cy="56" r="30" fill="#dbe8fd"/>
+      <g transform="translate(46 36) scale(0.833)" fill="none" stroke="#2563eb" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="18"/><path d="m31 17-4 10-10 4 4-10 10-4Z"/></g>
+      <text x="280" y="58" text-anchor="end" font-size="13" letter-spacing="2" fill="#55678a" font-family="'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace">01</text>
+      <rect class="grow" style="transform-origin:40px 0;animation-delay:0.4s" x="40" y="104" width="44" height="4" rx="2" fill="#2563eb"/>
+      <text x="40" y="140" font-size="21" font-weight="700" letter-spacing="-.3" fill="#030b1b" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Dados confiáveis</text>
+      <text x="40" y="170" font-size="14" fill="#3f4f6b">Antes de qualquer gráfico, o dado</text><text x="40" y="192" font-size="14" fill="#3f4f6b">precisa estar limpo, modelado e</text><text x="40" y="214" font-size="14" fill="#3f4f6b">fácil de auditar.</text>
     </g>
     <g class="rise d2">
-      <circle class="float" style="animation-delay:-2s" cx="386" cy="56" r="30" fill="#dce7fc"/>
-      <g transform="translate(366 36) scale(0.833)" fill="none" stroke="#6d28d9" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round"><path d="M27 4 9 27h14l-3 17 19-24H25l2-16Z"/></g>
-      <text x="600" y="58" text-anchor="end" font-size="13" letter-spacing="2" fill="#5f6880" font-family="'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace">02</text>
+      <circle class="float" style="animation-delay:-2s" cx="386" cy="56" r="30" fill="#dbe8fd"/>
+      <g transform="translate(366 36) scale(0.833)" fill="none" stroke="#6d28d9" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round"><path d="m24 6 19 10-19 10L5 16 24 6Z"/><path d="m5 24 19 10 19-10"/><path d="m5 32 19 10 19-10"/></g>
+      <text x="600" y="58" text-anchor="end" font-size="13" letter-spacing="2" fill="#55678a" font-family="'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace">02</text>
       <rect class="grow" style="transform-origin:360px 0;animation-delay:0.55s" x="360" y="104" width="44" height="4" rx="2" fill="#6d28d9"/>
-      <text x="360" y="140" font-size="21" font-weight="700" letter-spacing="-.3" fill="#070d1f" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Automação</text>
-      <text x="360" y="170" font-size="14" fill="#4b5468">Relatórios e pipelines que rodam</text><text x="360" y="192" font-size="14" fill="#4b5468">sozinhos, para o time gastar tempo</text><text x="360" y="214" font-size="14" fill="#4b5468">analisando e não copiando</text><text x="360" y="236" font-size="14" fill="#4b5468">planilhas.</text>
+      <text x="360" y="140" font-size="21" font-weight="700" letter-spacing="-.3" fill="#030b1b" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Foco no negócio</text>
+      <text x="360" y="170" font-size="14" fill="#3f4f6b">Cada dashboard responde a uma</text><text x="360" y="192" font-size="14" fill="#3f4f6b">pergunta de decisão, sem enfeite</text><text x="360" y="214" font-size="14" fill="#3f4f6b">que não ajuda ninguém.</text>
     </g>
     <g class="rise d3">
-      <circle class="float" style="animation-delay:-4s" cx="706" cy="56" r="30" fill="#dce7fc"/>
-      <g transform="translate(686 36) scale(0.833)" fill="none" stroke="#8a5a00" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round"><path d="m24 6 19 10-19 10L5 16 24 6Z"/><path d="m5 24 19 10 19-10"/><path d="m5 32 19 10 19-10"/></g>
-      <text x="920" y="58" text-anchor="end" font-size="13" letter-spacing="2" fill="#5f6880" font-family="'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace">03</text>
-      <rect class="grow" style="transform-origin:680px 0;animation-delay:0.7s" x="680" y="104" width="44" height="4" rx="2" fill="#8a5a00"/>
-      <text x="680" y="140" font-size="21" font-weight="700" letter-spacing="-.3" fill="#070d1f" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Foco no negócio</text>
-      <text x="680" y="170" font-size="14" fill="#4b5468">Cada dashboard responde a uma</text><text x="680" y="192" font-size="14" fill="#4b5468">pergunta de decisão, sem enfeite</text><text x="680" y="214" font-size="14" fill="#4b5468">que não ajuda ninguém.</text>
+      <circle class="float" style="animation-delay:-4s" cx="706" cy="56" r="30" fill="#dbe8fd"/>
+      <g transform="translate(686 36) scale(0.833)" fill="none" stroke="#946200" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round"><path d="M27 4 9 27h14l-3 17 19-24H25l2-16Z"/></g>
+      <text x="920" y="58" text-anchor="end" font-size="13" letter-spacing="2" fill="#55678a" font-family="'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace">03</text>
+      <rect class="grow" style="transform-origin:680px 0;animation-delay:0.7s" x="680" y="104" width="44" height="4" rx="2" fill="#946200"/>
+      <text x="680" y="140" font-size="21" font-weight="700" letter-spacing="-.3" fill="#030b1b" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Automação</text>
+      <text x="680" y="170" font-size="14" fill="#3f4f6b">Relatórios e pipelines que rodam</text><text x="680" y="192" font-size="14" fill="#3f4f6b">sozinhos, para o time gastar tempo</text><text x="680" y="214" font-size="14" fill="#3f4f6b">analisando e não copiando</text><text x="680" y="236" font-size="14" fill="#3f4f6b">planilhas.</text>
     </g></g>
 </svg>
