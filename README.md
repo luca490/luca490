@@ -38,7 +38,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/daily-dark.svg" />
-  <img src="./assets/daily.svg" alt="Conceito de dados do dia 08/12/2026: Segurança em nível de linha. A RLS filtra as linhas que cada usuário enxerga com base em regras do modelo. Assim, um mesmo relatório serve a várias áreas sem expor dados indevidos." width="100%" />
+  <img src="./assets/daily.svg" alt="Conceito de dados do dia 09/12/2026: Correlação não é causalidade. Duas variáveis que se movem juntas não provam que uma causa a outra. Pode haver uma terceira variável por trás ou ser mera coincidência." width="100%" />
 </picture>
 
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" /><img src="./assets/divider.svg" alt="" width="100%" /></picture></div>
@@ -47,7 +47,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
-  <img src="./assets/telemetry.svg" alt="GitHub activity of luca490: Stars Earned 0, Contributions 0, Followers –. streak 0d · best 0d." width="100%" />
+  <img src="./assets/telemetry.svg" alt="GitHub activity of luca490: Stars Earned 0, Contributions 13, Followers 4. streak 0d · best 2d." width="100%" />
 </picture>
 
 <a href="https://lks-data.vercel.app">

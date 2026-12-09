@@ -2,7 +2,7 @@
 <!-- made with Profile README Studio by Emilly Budri · github.com/emillybudri/profile-readme-studio -->
   <title>Lucas de Lima Oliveira — Analista de Dados · Power BI. Transformo dados brutos em insights estratégicos para decisões de negócio.</title>
   <defs>
-<linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#07152e"/><stop offset=".55" stop-color="#030b1b"/><stop offset="1" stop-color="#051024"/></linearGradient><clipPath id="paper-clip"><rect width="1000" height="340" rx="20"/></clipPath><linearGradient id="avatar" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#93c5fd" flood-opacity=".18"/></filter>
+<linearGradient id="paper" x1="0" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#061439"/><stop offset=".55" stop-color="#010f2c"/><stop offset="1" stop-color="#02133a"/></linearGradient><clipPath id="paper-clip"><rect width="1000" height="340" rx="20"/></clipPath><linearGradient id="avatar" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#7fa6dd"/></linearGradient><filter id="lift" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#9cc0f5" flood-opacity=".18"/></filter>
     <style>
       .rise{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
       .d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.28s}
@@ -36,35 +36,35 @@
 
   <g clip-path="url(#paper-clip)">
     <rect width="1000" height="340" fill="url(#paper)"/>
-    <path class="drift" d="M934.0 177.5 Q877.9 244.9 785.8 269.6 Q693.6 294.3 661.3 202.1 Q629.0 110.0 664.6 23.6 Q700.2 -62.8 791.0 -47.1 Q881.7 -31.5 935.9 39.2 Q990.0 110.0 934.0 177.5Z" fill="#0a1b3f" opacity="1"/>
-    <path class="drift2" d="M1015.5 354.6 Q993.0 409.1 935.7 399.2 Q878.4 389.4 838.2 344.7 Q798.0 300.0 835.5 250.6 Q873.0 201.3 931.5 198.7 Q990.0 196.1 1014.0 248.0 Q1038.0 300.0 1015.5 354.6Z" fill="#1e3a8a" opacity="0.45"/>
-    <path class="drift2" d="M663.5 362.9 Q649.5 405.7 603.4 399.9 Q557.2 394.0 533.6 357.0 Q510.0 320.0 536.5 288.0 Q563.1 256.1 606.8 244.4 Q650.4 232.7 663.9 276.4 Q677.4 320.0 663.5 362.9Z" fill="#0a1b3f" opacity="0.9"/>
+    <path class="drift" d="M934.0 177.5 Q877.9 244.9 785.8 269.6 Q693.6 294.3 661.3 202.1 Q629.0 110.0 664.6 23.6 Q700.2 -62.8 791.0 -47.1 Q881.7 -31.5 935.9 39.2 Q990.0 110.0 934.0 177.5Z" fill="#08183f" opacity="1"/>
+    <path class="drift2" d="M1015.5 354.6 Q993.0 409.1 935.7 399.2 Q878.4 389.4 838.2 344.7 Q798.0 300.0 835.5 250.6 Q873.0 201.3 931.5 198.7 Q990.0 196.1 1014.0 248.0 Q1038.0 300.0 1015.5 354.6Z" fill="#1e4272" opacity="0.45"/>
+    <path class="drift2" d="M663.5 362.9 Q649.5 405.7 603.4 399.9 Q557.2 394.0 533.6 357.0 Q510.0 320.0 536.5 288.0 Q563.1 256.1 606.8 244.4 Q650.4 232.7 663.9 276.4 Q677.4 320.0 663.5 362.9Z" fill="#08183f" opacity="0.9"/>
     <path class="twinkle" style="animation-delay:0.2s" fill="#3b82f6" d="M560 62 Q562.24 67.76 568 70 Q562.24 72.24 560 78 Q557.76 72.24 552 70 Q557.76 67.76 560 62Z"/>
-    <path class="twinkle" style="animation-delay:1.3s" fill="#f5a623" d="M960 44 Q961.68 48.32 966 50 Q961.68 51.68 960 56 Q958.32 51.68 954 50 Q958.32 48.32 960 44Z"/>
+    <path class="twinkle" style="animation-delay:1.3s" fill="#eaa236" d="M960 44 Q961.68 48.32 966 50 Q961.68 51.68 960 56 Q958.32 51.68 954 50 Q958.32 48.32 960 44Z"/>
 
     <g font-family="'Segoe UI', 'SF Pro Text', -apple-system, 'Helvetica Neue', Arial, sans-serif">
       <text class="rise d1" x="40" y="78" font-size="12" font-weight="600" letter-spacing="3" fill="#3b82f6">ANALISTA DE DADOS · POWER BI</text>
-      <text class="rise d2" x="37" y="121" font-size="37" font-weight="700" letter-spacing="-1" fill="#f8fafc" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Lucas de Lima Oliveira</text>
-      <g class="rise d3"><text x="40" y="173" font-size="17" fill="#cbd5e5">Transformo dados brutos em insights estratégicos</text><text x="40" y="198" font-size="17" fill="#cbd5e5">para decisões de negócio.</text></g>
-      <g transform="translate(0 235)"><g class="pop" style="animation-delay:0.5s"><g transform="translate(0 0)"><rect x="40" y="0" width="95" height="30" rx="15.0" fill="#07152e" stroke="#14284f" stroke-width="1.2"/><circle cx="58" cy="15.0" r="4" fill="#3b82f6"/><text x="68" y="19.5" font-size="12.5" fill="#cbd5e5">Power BI</text></g></g><g class="pop" style="animation-delay:0.6s"><g transform="translate(0 0)"><rect x="145.0" y="0" width="82" height="30" rx="15.0" fill="#07152e" stroke="#14284f" stroke-width="1.2"/><circle cx="163.0" cy="15.0" r="4" fill="#a78bfa"/><text x="173" y="19.5" font-size="12.5" fill="#cbd5e5">Python</text></g></g><g class="pop" style="animation-delay:0.7s"><g transform="translate(0 0)"><rect x="236.75" y="0" width="62" height="30" rx="15.0" fill="#07152e" stroke="#14284f" stroke-width="1.2"/><circle cx="254.75" cy="15.0" r="4" fill="#f5a623"/><text x="265" y="19.5" font-size="12.5" fill="#cbd5e5">SQL</text></g></g><g class="pop" style="animation-delay:0.8s"><g transform="translate(0 0)"><rect x="308.625" y="0" width="62" height="30" rx="15.0" fill="#07152e" stroke="#14284f" stroke-width="1.2"/><circle cx="326.625" cy="15.0" r="4" fill="#3b82f6"/><text x="337" y="19.5" font-size="12.5" fill="#cbd5e5">DAX</text></g></g></g>
+      <text class="rise d2" x="37" y="121" font-size="37" font-weight="700" letter-spacing="-1" fill="#fdfdfd" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Lucas de Lima Oliveira</text>
+      <g class="rise d3"><text x="40" y="173" font-size="17" fill="#c6d2de">Transformo dados brutos em insights estratégicos</text><text x="40" y="198" font-size="17" fill="#c6d2de">para decisões de negócio.</text></g>
+      <g transform="translate(0 235)"><g class="pop" style="animation-delay:0.5s"><g transform="translate(0 0)"><rect x="40" y="0" width="95" height="30" rx="15.0" fill="#061439" stroke="#17305f" stroke-width="1.2"/><circle cx="58" cy="15.0" r="4" fill="#3b82f6"/><text x="68" y="19.5" font-size="12.5" fill="#c6d2de">Power BI</text></g></g><g class="pop" style="animation-delay:0.6s"><g transform="translate(0 0)"><rect x="145.0" y="0" width="82" height="30" rx="15.0" fill="#061439" stroke="#17305f" stroke-width="1.2"/><circle cx="163.0" cy="15.0" r="4" fill="#7fa6dd"/><text x="173" y="19.5" font-size="12.5" fill="#c6d2de">Python</text></g></g><g class="pop" style="animation-delay:0.7s"><g transform="translate(0 0)"><rect x="236.75" y="0" width="62" height="30" rx="15.0" fill="#061439" stroke="#17305f" stroke-width="1.2"/><circle cx="254.75" cy="15.0" r="4" fill="#eaa236"/><text x="265" y="19.5" font-size="12.5" fill="#c6d2de">SQL</text></g></g><g class="pop" style="animation-delay:0.8s"><g transform="translate(0 0)"><rect x="308.625" y="0" width="62" height="30" rx="15.0" fill="#061439" stroke="#17305f" stroke-width="1.2"/><circle cx="326.625" cy="15.0" r="4" fill="#3b82f6"/><text x="337" y="19.5" font-size="12.5" fill="#c6d2de">DAX</text></g></g></g>
 
       <g class="float"><g filter="url(#lift)">
-        <rect x="640" y="58" width="270" height="168" rx="20" fill="#07152e" stroke="#14284f"/>
+        <rect x="640" y="58" width="270" height="168" rx="20" fill="#061439" stroke="#17305f"/>
         <circle cx="690" cy="110" r="30" fill="url(#avatar)"/>
-        <text x="690" y="118" text-anchor="middle" font-size="21" font-weight="700" fill="#07152e" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">LO</text>
-        <text x="734" y="104" font-size="15" font-weight="700" fill="#f8fafc">Lucas</text>
-        <text x="734" y="124" font-size="11.5" fill="#93a8c7">@luca490</text>
-        <rect x="662" y="158" width="226" height="1" fill="#14284f"/>
+        <text x="690" y="118" text-anchor="middle" font-size="21" font-weight="700" fill="#061439" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">LO</text>
+        <text x="734" y="104" font-size="15" font-weight="700" fill="#fdfdfd">Lucas</text>
+        <text x="734" y="124" font-size="11.5" fill="#8a9db8">@luca490</text>
+        <rect x="662" y="158" width="226" height="1" fill="#17305f"/>
         <circle class="live" cx="672" cy="190" r="5" fill="#4ade80"/>
-        <text x="686" y="194.5" font-size="12.5" fill="#cbd5e5">Open to new projects</text>
+        <text x="686" y="194.5" font-size="12.5" fill="#c6d2de">Open to new projects</text>
       </g></g>
       <g class="float" style="animation-delay:-2.5s"><g filter="url(#lift)">
-        <rect x="566" y="214" width="230" height="64" rx="16" fill="#07152e" stroke="#14284f"/>
+        <rect x="566" y="214" width="230" height="64" rx="16" fill="#061439" stroke="#17305f"/>
         <text x="584" y="238" font-size="9.5" font-weight="700" letter-spacing="2" fill="#3b82f6">CURRENTLY</text>
-        <text x="584" y="260" font-size="13" fill="#f8fafc">Building with Power BI, DAX</text>
+        <text x="584" y="260" font-size="13" fill="#fdfdfd">Building with Power BI, DAX</text>
       </g></g>
       <g class="float" style="animation-delay:-4s"><g filter="url(#lift)">
-        <circle cx="918" cy="250" r="34" fill="#07152e" stroke="#14284f"/>
+        <circle cx="918" cy="250" r="34" fill="#061439" stroke="#17305f"/>
         <g transform="translate(900 232) scale(0.750)" fill="none" stroke="#3b82f6" stroke-width="3.20" stroke-linecap="round" stroke-linejoin="round"><path d="M24 4v10M24 34v10M4 24h10M34 24h10M10 10l7 7M31 31l7 7M38 10l-7 7M17 31l-7 7"/></g>
       </g></g>
     </g>

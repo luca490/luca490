@@ -46,9 +46,9 @@
     </g>
     <g class="rise d2">
       <circle class="float" style="animation-delay:-2s" cx="386" cy="56" r="30" fill="#dbe8fd"/>
-      <g transform="translate(366 36) scale(0.833)" fill="none" stroke="#6d28d9" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round"><path d="m24 6 19 10-19 10L5 16 24 6Z"/><path d="m5 24 19 10 19-10"/><path d="m5 32 19 10 19-10"/></g>
+      <g transform="translate(366 36) scale(0.833)" fill="none" stroke="#2f5f9e" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round"><path d="m24 6 19 10-19 10L5 16 24 6Z"/><path d="m5 24 19 10 19-10"/><path d="m5 32 19 10 19-10"/></g>
       <text x="600" y="58" text-anchor="end" font-size="13" letter-spacing="2" fill="#55678a" font-family="'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace">02</text>
-      <rect class="grow" style="transform-origin:360px 0;animation-delay:0.55s" x="360" y="104" width="44" height="4" rx="2" fill="#6d28d9"/>
+      <rect class="grow" style="transform-origin:360px 0;animation-delay:0.55s" x="360" y="104" width="44" height="4" rx="2" fill="#2f5f9e"/>
       <text x="360" y="140" font-size="21" font-weight="700" letter-spacing="-.3" fill="#030b1b" font-family="'Segoe UI Variable Display', 'Segoe UI', 'SF Pro Display', -apple-system, 'Helvetica Neue', Arial, sans-serif">Foco no negócio</text>
       <text x="360" y="170" font-size="14" fill="#3f4f6b">Cada dashboard responde a uma</text><text x="360" y="192" font-size="14" fill="#3f4f6b">pergunta de decisão, sem enfeite</text><text x="360" y="214" font-size="14" fill="#3f4f6b">que não ajuda ninguém.</text>
     </g>
