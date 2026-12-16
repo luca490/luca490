@@ -72,7 +72,7 @@
       <g class="grow" style="transform-origin:76px 0"><rect x="76" y="358" width="327" height="14" rx="7" fill="#2563eb"/><rect x="406" y="358" width="297" height="14" rx="7" fill="#2f5f9e"/><rect x="706" y="358" width="107" height="14" rx="7" fill="#946200"/><rect x="816" y="358" width="88" height="14" rx="7" fill="#93b8f8"/><rect x="907" y="358" width="46" height="14" rx="7" fill="#55678a"/></g>
       <circle cx="81" cy="398" r="5" fill="#2563eb"/><text x="93" y="402" font-size="11.5" fill="#030b1b">Python<tspan fill="#55678a"> 38%</tspan></text><circle cx="229" cy="398" r="5" fill="#2f5f9e"/><text x="241" y="402" font-size="11.5" fill="#030b1b">TypeScript<tspan fill="#55678a"> 34%</tspan></text><circle cx="377" cy="398" r="5" fill="#946200"/><text x="389" y="402" font-size="11.5" fill="#030b1b">xBase<tspan fill="#55678a"> 12%</tspan></text><circle cx="525" cy="398" r="5" fill="#93b8f8"/><text x="537" y="402" font-size="11.5" fill="#030b1b">Java<tspan fill="#55678a"> 10%</tspan></text><circle cx="673" cy="398" r="5" fill="#55678a"/><text x="685" y="402" font-size="11.5" fill="#030b1b">JavaScript<tspan fill="#55678a"> 6%</tspan></text>
       <circle class="live" cx="45" cy="428" r="4" fill="#16a34a"/>
-      <text x="58" y="431.5" font-size="9" letter-spacing="1.2" fill="#55678a" font-family="'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace">UPDATED 2026.12.15 · 23:18</text>
+      <text x="58" y="431.5" font-size="9" letter-spacing="1.2" fill="#55678a" font-family="'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace">UPDATED 2026.12.16 · 14:13</text>
     </g>
   </g>
   <rect x="1" y="1" width="998" height="446" rx="19" fill="none" stroke="#2563eb" stroke-opacity=".18" stroke-width="2"/>
